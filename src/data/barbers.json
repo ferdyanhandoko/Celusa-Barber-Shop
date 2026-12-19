@@ -1,0 +1,38 @@
+[
+  {
+    "id": "amara",
+    "name": "Amara Okafor",
+    "firstName": "Amara",
+    "role": "Senior Barber · Fades & Curls",
+    "shortRole": "Senior Barber",
+    "bio": "Amara treats a fade like architecture — clean lines, soft transitions, no visible scaffolding. She is the person to see for textured hair, sharp skin fades and a beard that finally behaves.",
+    "specialties": ["Skin fades", "Curly hair", "Beard sculpting"],
+    "image": "barber-02",
+    "worksDays": [2, 4, 5, 6],
+    "accent": "saffron"
+  },
+  {
+    "id": "ren",
+    "name": "Ren Takahashi",
+    "firstName": "Ren",
+    "role": "Master Barber · Scissor Work & Shaves",
+    "shortRole": "Master Barber",
+    "bio": "Twenty years of blades and brushes, distilled into a quiet chair-side calm. Ren cuts with scissors first, finishes with a straight razor and believes a good haircut should still look right six weeks later.",
+    "specialties": ["Scissor cuts", "Hot-towel shaves", "Classic tailoring"],
+    "image": "barber-03",
+    "worksDays": [0, 2, 3, 5, 6],
+    "accent": "coral"
+  },
+  {
+    "id": "sienna",
+    "name": "Sienna Blake",
+    "firstName": "Sienna",
+    "role": "Colour Director · Cut & Style",
+    "shortRole": "Colour Director",
+    "bio": "Sienna has an editorial eye and a colourist's patience. From a barely-there grey blend to a full plum-copper statement, she builds tones that look expensive because they look like you.",
+    "specialties": ["Colour & gloss", "Textured cuts", "Editorial styling"],
+    "image": "barber-04",
+    "worksDays": [0, 3, 4, 6],
+    "accent": "cobalt"
+  }
+]

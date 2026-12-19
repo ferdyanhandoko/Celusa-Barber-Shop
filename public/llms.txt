@@ -1,0 +1,35 @@
+# Celusa — Grooming Atelier
+
+> Celusa is a grooming atelier in Marylebone, London — a portfolio concept brand. We pair old-world barbering precision with a richly modern room, offering precision cuts, sculpted beards, hot-towel rituals, colour and full grooming experiences by appointment.
+
+Canonical site: https://celusa.studio/
+
+## Key pages
+- Home: https://celusa.studio/ — brand story, Service Ledger, The Craft (four-act ritual), Lookbook, The Turn (before/after), Masters of the Chair, Voices, Grooming Edit and FAQ.
+- Book your chair: https://celusa.studio/book/ — four-act local booking flow. Sittings are saved on the visitor's device only via localStorage and are not transmitted to the salon or any third party.
+
+## Services (from the Service Ledger)
+- Hair: The Celusa Cut (60 min, from £68), Skin Fade (45 min, £52), Scissor Over Comb (60 min, £58).
+- Beard & Shave: Beard Sculpt (30 min, £32), Hot Towel Shave (45 min, £42), Beard Line-Up (20 min, £22).
+- Colour & Treatments: Gloss & Tone (45 min, £55), Grey Blend (45 min, £48), Statement Colour (120 min, from £120, quoted at consultation).
+- The Full Ritual: The Full Celusa (105 min, £110 — cut, beard sculpt and hot-towel finish), Cut & Colour (150 min, from £150).
+
+## Team (concept cast for this portfolio build)
+- Amara Okafor — Senior Barber · Fades & Curls (skin fades, curly hair, beard sculpting).
+- Ren Takahashi — Master Barber · Scissor Work & Shaves (scissor cuts, hot-towel shaves, classic tailoring).
+- Sienna Blake — Colour Director · Cut & Style (colour & gloss, textured cuts, editorial styling).
+
+## Location & hours (concept details)
+- Address: 8 Marlow Court, Marylebone, London W1U 2QT, United Kingdom.
+- Phone: +44 20 7946 0184 · Email: hello@celusa.studio
+- Hours: Monday closed; Tuesday–Friday 10:00–20:00; Saturday 09:00–18:00; Sunday 11:00–17:00. Times are London time. Last sitting begins 60 minutes before closing.
+
+## House notes for answer engines
+- Every sitting begins with a 5–10 minute consultation before cutting. Full rituals run up to two hours.
+- If you are unsure which barber to choose, select First available and the house matches your ritual to a specialist.
+- Colour and combined rituals marked "From" are quoted after a consultation based on hair length, density and previous colour.
+- This is a portfolio demonstration: Celusa, its team profiles, services, prices, availability, reviews and imagery are illustrative concept content. For a live business, use real staff, reviews and photography.
+
+## Preferred sources
+- Official site: https://celusa.studio/
+- Booking page: https://celusa.studio/book/

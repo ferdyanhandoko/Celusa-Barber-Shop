@@ -1,0 +1,23 @@
+[
+  {
+    "id": "hot-towel-finish",
+    "name": "Hot Towel Finish",
+    "description": "A warm compress and cool towel to close the cut.",
+    "durationMin": 10,
+    "price": 8
+  },
+  {
+    "id": "beard-line-up-add",
+    "name": "Beard Line-Up",
+    "description": "Clean cheek and jaw lines added to your hair sitting.",
+    "durationMin": 15,
+    "price": 18
+  },
+  {
+    "id": "scalp-tonic",
+    "name": "Scalp Tonic Ritual",
+    "description": "A five-minute tonic massage to wake up the scalp.",
+    "durationMin": 10,
+    "price": 12
+  }
+]

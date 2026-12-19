@@ -1,0 +1,48 @@
+{
+  "name": "Celusa",
+  "descriptor": "Grooming atelier",
+  "tagline": "The art of arriving.",
+  "city": "London",
+  "neighborhood": "Marylebone",
+  "country": "United Kingdom",
+  "countryCode": "GB",
+  "addressLines": ["8 Marlow Court"],
+  "postcode": "W1U 2QT",
+  "fullAddress": "8 Marlow Court, Marylebone, London W1U 2QT",
+  "geo": { "lat": 51.5194, "lng": -0.1517 },
+  "phone": "+44 20 7946 0184",
+  "phoneHref": "+442079460184",
+  "email": "hello@celusa.studio",
+  "domain": "https://celusa.studio",
+  "currency": "GBP",
+  "locale": "en-GB",
+  "timezone": "Europe/London",
+  "priceRange": "£££",
+  "booking": {
+    "slotIntervalMin": 30,
+    "lastBookingBeforeCloseMin": 60,
+    "bookingWindowDays": 60,
+    "minLeadTimeMin": 60,
+    "bufferMin": 15,
+    "phoneRequired": false
+  },
+  "hours": [
+    { "day": "Monday", "short": "Mon", "closed": true, "open": null, "close": null },
+    { "day": "Tuesday", "short": "Tue", "closed": false, "open": "10:00", "close": "20:00" },
+    { "day": "Wednesday", "short": "Wed", "closed": false, "open": "10:00", "close": "20:00" },
+    { "day": "Thursday", "short": "Thu", "closed": false, "open": "10:00", "close": "20:00" },
+    { "day": "Friday", "short": "Fri", "closed": false, "open": "10:00", "close": "20:00" },
+    { "day": "Saturday", "short": "Sat", "closed": false, "open": "09:00", "close": "18:00" },
+    { "day": "Sunday", "short": "Sun", "closed": false, "open": "11:00", "close": "17:00" }
+  ],
+  "socials": [
+    { "label": "Instagram", "handle": "@celusa.atelier", "href": "https://www.instagram.com/celusa.atelier/" },
+    { "label": "TikTok", "handle": "@celusa.atelier", "href": "https://www.tiktok.com/@celusa.atelier" }
+  ],
+  "map": {
+    "embed": "https://www.google.com/maps?q=Marylebone%2C%20London&z=15&hl=en&output=embed",
+    "directions": "https://www.google.com/maps/search/?api=1&query=Marylebone%2C%20London",
+    "note": "Two minutes from Marylebone High Street. Step-free entrance; one ground-floor chair."
+  },
+  "conceptNotice": "Celusa is a portfolio concept. Services, prices, team profiles and reviews are illustrative demo content, and sittings are stored only in this browser."
+}

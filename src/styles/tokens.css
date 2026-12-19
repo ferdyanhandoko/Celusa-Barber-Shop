@@ -1,0 +1,117 @@
+:root {
+  /* Palette — A Jewel Box After Dark */
+  --ink-950: #0C0811;
+  --ink-900: #130C1A;
+  --ink-800: #1E1327;
+  --ink-700: #2C1D36;
+  --oxblood-800: #5C0E1C;
+  --oxblood-700: #7A1426;
+  --oxblood-500: #A62238;
+  --emerald-900: #07342B;
+  --emerald-800: #0B4438;
+  --emerald-600: #146656;
+  --emerald-400: #43B39A;
+  --cobalt-800: #1B2E82;
+  --cobalt-700: #223CA3;
+  --cobalt-300: #8FA8FF;
+  --saffron-500: #E9A93B;
+  --saffron-400: #F2BC5A;
+  --saffron-200: #F8DFAE;
+  --coral-500: #E65A3F;
+  --rose-300: #D9A58F;
+  --porcelain-50: #FBF6EC;
+  --porcelain-100: #F4EBDD;
+  --porcelain-200: #E8DAC6;
+  --porcelain-300: #D8C7AF;
+  --white: #FFFDF8;
+
+  /* Semantic */
+  --surface-ink: var(--ink-950);
+  --surface-oxblood: var(--oxblood-700);
+  --surface-emerald: var(--emerald-800);
+  --surface-cobalt: var(--cobalt-700);
+  --surface-saffron: var(--saffron-500);
+  --surface-porcelain: var(--porcelain-100);
+  --surface-card-dark: var(--ink-800);
+  --surface-card-light: var(--porcelain-50);
+  --text-on-dark: var(--porcelain-100);
+  --text-on-dark-muted: rgba(244, 235, 221, 0.74);
+  --text-on-light: var(--ink-950);
+  --text-on-light-muted: rgba(12, 8, 17, 0.72);
+  --text-on-saffron: var(--ink-950);
+  --text-accent-dark: var(--saffron-500);
+  --text-accent-light: var(--oxblood-700);
+  --border-dark: rgba(244, 235, 221, 0.18);
+  --border-light: rgba(12, 8, 17, 0.16);
+  --border-gold: rgba(233, 169, 59, 0.45);
+  --focus-ring-dark: var(--saffron-500);
+  --focus-ring-light: var(--cobalt-700);
+
+  /* Type */
+  --font-display: 'Fraunces Variable', 'Iowan Old Style', 'Palatino Linotype', Georgia, serif;
+  --font-sans: 'Archivo Variable', 'Archivo', 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: 'DM Mono', 'Courier New', monospace;
+
+  --type-hero: clamp(3.9rem, 12.6vw, 13.5rem);
+  --type-mega: clamp(4.5rem, 21vw, 23rem);
+  --type-display: clamp(3rem, 7.6vw, 8.5rem);
+  --type-h3: clamp(2rem, 4.2vw, 4.25rem);
+  --type-h4: clamp(1.5rem, 2.4vw, 2.5rem);
+  --type-quote: clamp(1.75rem, 3.8vw, 4rem);
+  --type-lead: clamp(1.125rem, 1.55vw, 1.5rem);
+  --type-body: clamp(1rem, 1.05vw, 1.125rem);
+  --type-small: 0.875rem;
+  --type-label: 0.75rem;
+  --type-menu: clamp(2.5rem, 5.8vw, 6.25rem);
+
+  /* Layout */
+  --gutter: clamp(20px, 4.2vw, 68px);
+  --section-pad: clamp(84px, 10vw, 168px);
+  --maxw: 1680px;
+  --header-h: 86px;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+  --space-24: 96px;
+
+  /* Shape */
+  --radius-xs: 2px;
+  --radius-arch: 999px 999px 0 0;
+  --radius-pill: 999px;
+
+  /* Elevation */
+  --shadow-card-light: 0 2px 0 rgba(12, 8, 17, 0.06), 0 24px 60px -28px rgba(12, 8, 17, 0.35);
+  --shadow-card-dark: 0 30px 80px -30px rgba(0, 0, 0, 0.65);
+  --shadow-lift: 0 36px 90px -34px rgba(12, 8, 17, 0.6);
+  --shadow-gold: 0 32px 96px -38px rgba(233, 169, 59, 0.55);
+
+  /* Motion */
+  --dur-instant: 120ms;
+  --dur-fast: 180ms;
+  --dur-base: 320ms;
+  --dur-slow: 620ms;
+  --dur-cinematic: 900ms;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.76, 0, 0.24, 1);
+  --ease-soft: cubic-bezier(0.33, 1, 0.68, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  /* Layers */
+  --z-sticky: 30;
+  --z-cursor: 60;
+  --z-nav: 80;
+  --z-menu: 90;
+  --z-modal: 100;
+  --z-grain: 110;
+  --z-toast: 120;
+  --z-intro: 130;
+}

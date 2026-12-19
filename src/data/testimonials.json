@@ -1,0 +1,34 @@
+[
+  {
+    "id": "t1",
+    "quote": "I walked in expecting a haircut and left feeling like I'd had a small holiday. The fade is still perfect three weeks later — and nobody has ever explained how to style it at home like this.",
+    "name": "James K.",
+    "meta": "The Full Celusa · with Ren",
+    "monogram": "JK",
+    "accent": "saffron"
+  },
+  {
+    "id": "t2",
+    "quote": "Sienna took my grown-out bob and gave it a plum gloss that looks expensive without looking loud. Three friends have asked where I go. I'm almost reluctant to tell them.",
+    "name": "Priya S.",
+    "meta": "Cut & Colour · with Sienna",
+    "monogram": "PS",
+    "accent": "coral"
+  },
+  {
+    "id": "t3",
+    "quote": "Amara actually listens. She looked at how my hair grows, asked what my mornings look like, then gave me the first fade that has ever suited my face. The room is ridiculous, in the best way.",
+    "name": "Marcus T.",
+    "meta": "Skin Fade · with Amara",
+    "monogram": "MT",
+    "accent": "rose"
+  },
+  {
+    "id": "t4",
+    "quote": "The hot towel shave is the closest thing I've found to switching off for forty-five minutes. No rushing, no upselling — just a proper craftsman doing proper work.",
+    "name": "Daniel O.",
+    "meta": "Hot Towel Shave · with Ren",
+    "monogram": "DO",
+    "accent": "emerald"
+  }
+]

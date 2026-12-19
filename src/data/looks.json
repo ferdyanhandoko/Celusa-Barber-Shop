@@ -1,0 +1,52 @@
+[
+  {
+    "id": "look-crop",
+    "name": "The Textured Crop",
+    "description": "Lived-in movement with a clean perimeter. Messy on purpose, never careless.",
+    "ask": "Ask for a textured French crop with a lived-in fringe and a clean tapered perimeter — matte finish, no hard gel.",
+    "image": "look-crop",
+    "serviceId": "signature-cut",
+    "accent": "cobalt",
+    "alt": "Model with a textured crop haircut and lived-in fringe styled with a matte finish."
+  },
+  {
+    "id": "look-slick",
+    "name": "The Slick Part",
+    "description": "Old-money polish with a modern silhouette. Pomade, parting, done.",
+    "ask": "Ask for a classic side part with a soft taper, glossy but not greasy. Works best with thick, straight-to-wavy hair.",
+    "image": "look-slick",
+    "serviceId": "scissor-cut",
+    "accent": "saffron",
+    "alt": "Model with a glossy slick-back side-part haircut and sharp parting, wearing a tailored jacket."
+  },
+  {
+    "id": "look-fade",
+    "name": "The Skin Fade",
+    "description": "A gradient from skin to length, blended until you can't see where it starts.",
+    "ask": "Ask for a mid-to-high skin fade with a natural-textured top and a crisp line-up. Amara and Ren are the house specialists.",
+    "image": "look-fade",
+    "serviceId": "skin-fade",
+    "accent": "emerald",
+    "alt": "Model with a precise skin fade and shaped coily hair on top, showing a flawless gradient blend."
+  },
+  {
+    "id": "look-beard",
+    "name": "The Sculpted Beard",
+    "description": "Cheek line, jaw line, and a finish that makes the whole face make sense.",
+    "ask": "Ask for a full sculpted beard with a crisp cheek line, defined jaw and tidy neckline. Bring a photo if you have a length in mind.",
+    "image": "look-beard",
+    "serviceId": "beard-sculpt",
+    "accent": "coral",
+    "alt": "Model with a full sculpted beard featuring a crisp cheek line and defined jawline, shown in three-quarter profile."
+  },
+  {
+    "id": "look-statement",
+    "name": "The Statement",
+    "description": "A sharp bob, a bold crop, or a hit of colour. For the ones who'd rather be remembered.",
+    "ask": "Ask for a sleek blunt bob with a glossy plum-copper tone. Sienna will match the shade to your skin tone and morning routine.",
+    "image": "look-statement",
+    "serviceId": "statement-colour",
+    "accent": "oxblood",
+    "alt": "Model with a bold short haircut and glossy colour accent, photographed with an editorial gaze."
+  }
+]

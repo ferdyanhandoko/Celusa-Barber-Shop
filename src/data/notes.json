@@ -1,0 +1,29 @@
+[
+  {
+    "id": "n1",
+    "index": "01",
+    "category": "Hair",
+    "icon": "scissors",
+    "accent": "oxblood",
+    "title": "How to ask for the right fade",
+    "body": "A fade is a gradient, not a single haircut. Low sits close to the ear, mid balances above it, high climbs toward the crown. Bring a photo, tell us how you style your hair on a normal morning, and we'll match the fade to your head — not to a trend."
+  },
+  {
+    "id": "n2",
+    "index": "02",
+    "category": "Beard",
+    "icon": "razor",
+    "accent": "emerald",
+    "title": "Keeping your beard sharp between sittings",
+    "body": "A beard looks best when the neckline and cheek line stay tidy. Brush daily, oil when it feels dry, and resist trimming the top yourself. Most shapes return to their edge every two to three weeks; a five-minute line-up keeps yours looking intentional."
+  },
+  {
+    "id": "n3",
+    "index": "03",
+    "category": "Colour",
+    "icon": "bottle",
+    "accent": "cobalt",
+    "title": "Colour, without the commitment",
+    "body": "Grey blending and gloss are the quiet overachievers of the chair: they soften contrast, add shine and grow out without a harsh line. If you're new to colour, start with a gloss or a subtle blend, then decide how far you want to go."
+  }
+]
