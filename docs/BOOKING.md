@@ -10,7 +10,7 @@
 
 | | |
 |---|---|
-| **Route** | `/book/` (static `book/index.html`, pre-rendered; canonical `https://celusa.studio/book/`) |
+| **Route** | `/book/` (static `book/index.html`, pre-rendered; canonical `https://celusa-barber-shop.vercel.app/book/`) |
 | **Entry points** | Header “Reserve a chair” / “Book”, hero CTAs, Service Ledger rows (`?service=`), Lookbook modal (`?service=`), Team cards (`?barber=`), footer, mobile sticky bar, 404 page |
 | **Deep-link params** | `?service=<serviceId>`, `?barber=<barberId\|any>` — invalid values are ignored safely |
 | **State storage** | `localStorage['celusa:bookings:v1'] = { version: 1, bookings: Booking[] }` |

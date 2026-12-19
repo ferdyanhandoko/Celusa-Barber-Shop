@@ -2,6 +2,8 @@
 
 A premium barber booking website and portfolio concept for **Celusa**, a fictional grooming atelier in Marylebone, London. Built as a fully static React site with pre-rendered pages, cinematic scroll motion, and a local-first four-act booking flow.
 
+**Live:** https://celusa-barber-shop.vercel.app/ · **Booking:** https://celusa-barber-shop.vercel.app/book/ · **Showcase:** [docs/SHOWCASE.md](docs/SHOWCASE.md) · **Booking docs:** [docs/BOOKING.md](docs/BOOKING.md)
+
 > **Concept notice:** Celusa, its team, services, prices, reviews and imagery are illustrative content for a portfolio/demo build. Sittings are stored in the visitor's browser via `localStorage` and are never transmitted anywhere — the UI, Terms and Privacy modal state this explicitly. For a real salon deployment, replace concept content and generated concept-cast imagery with real details, reviews, photography and signed releases (see `DESIGN.md` Section 16 and `AGENTS.md`).
 
 ## Stack
@@ -142,7 +144,8 @@ Source files and mapping are recorded in `_masters/generation-log.md`. Responsiv
 - `dist/index.html` and `dist/book/index.html` are pre-rendered with full content, title/description/canonical/Open Graph/Twitter tags and JSON-LD (`HairSalon`, `WebSite`, `FAQPage`, `BreadcrumbList`, services/offers, employees, opening hours).
 - `public/robots.txt`, `public/sitemap.xml`, `public/llms.txt`, `public/site.webmanifest`, icons and `og-cover.jpg` (1200×630).
 - FAQ visible copy matches FAQPage schema; Grooming Edit notes provide original answer-friendly content.
-- Canonical domain in metadata is `https://celusa.studio/`; update `business.json`, `index.html`, `book/index.html`, `robots.txt`, `sitemap.xml`, `llms.txt` and `entry-server.jsx` when a real production domain is chosen.
+- **Live demo:** <https://celusa-barber-shop.vercel.app/> · **Booking:** <https://celusa-barber-shop.vercel.app/book/> · **Repository:** <https://github.com/ferdyanhandoko/Celusa-Barber-Shop>
+- Canonical/OG/sitemap URLs currently point to `https://celusa-barber-shop.vercel.app/`; when a custom domain is attached, update `business.json` (`domain`), `index.html`, `book/index.html`, `robots.txt`, `sitemap.xml` and `llms.txt`.
 
 ## Accessibility & motion
 
@@ -152,6 +155,10 @@ Source files and mapping are recorded in `_masters/generation-log.md`. Responsiv
 - axe-core (WCAG 2.2 AA) audit passes with 0 violations on `/` and `/book/` at desktop.
 
 ## Deployment
+
+- **Production:** https://celusa-barber-shop.vercel.app/ (Vercel project `celusa-barber-shop`, Vite preset, `dist/` output).
+- **Redeploy from CLI:** `vercel --prod --yes` (project is linked locally via `.vercel/project.json`, which is gitignored).
+- **Git auto-deploy:** the GitHub repo is pushed to <https://github.com/ferdyanhandoko/Celusa-Barber-Shop>. If Vercel Git integration is not yet connected, run `vercel git connect` or connect the repo from Vercel Dashboard → Project → Settings → Git. The CLI connect attempt fails until the Vercel GitHub App is authorised for the repository.
 
 `npm run build` produces a static `dist/` folder. Deploy it to any static host:
 - Serve `/` from `index.html`, `/book/` from `book/index.html`.

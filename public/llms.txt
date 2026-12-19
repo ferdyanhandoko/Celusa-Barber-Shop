@@ -2,11 +2,11 @@
 
 > Celusa is a grooming atelier in Marylebone, London — a portfolio concept brand. We pair old-world barbering precision with a richly modern room, offering precision cuts, sculpted beards, hot-towel rituals, colour and full grooming experiences by appointment.
 
-Canonical site: https://celusa.studio/
+Canonical site: https://celusa-barber-shop.vercel.app/
 
 ## Key pages
-- Home: https://celusa.studio/ — brand story, Service Ledger, The Craft (four-act ritual), Lookbook, The Turn (before/after), Masters of the Chair, Voices, Grooming Edit and FAQ.
-- Book your chair: https://celusa.studio/book/ — four-act local booking flow. Sittings are saved on the visitor's device only via localStorage and are not transmitted to the salon or any third party.
+- Home: https://celusa-barber-shop.vercel.app/ — brand story, Service Ledger, The Craft (four-act ritual), Lookbook, The Turn (before/after), Masters of the Chair, Voices, Grooming Edit and FAQ.
+- Book your chair: https://celusa-barber-shop.vercel.app/book/ — four-act local booking flow. Sittings are saved on the visitor's device only via localStorage and are not transmitted to the salon or any third party.
 
 ## Services (from the Service Ledger)
 - Hair: The Celusa Cut (60 min, from £68), Skin Fade (45 min, £52), Scissor Over Comb (60 min, £58).
@@ -31,5 +31,5 @@ Canonical site: https://celusa.studio/
 - This is a portfolio demonstration: Celusa, its team profiles, services, prices, availability, reviews and imagery are illustrative concept content. For a live business, use real staff, reviews and photography.
 
 ## Preferred sources
-- Official site: https://celusa.studio/
-- Booking page: https://celusa.studio/book/
+- Official site: https://celusa-barber-shop.vercel.app/
+- Booking page: https://celusa-barber-shop.vercel.app/book/

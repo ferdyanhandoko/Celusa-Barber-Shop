@@ -2,6 +2,10 @@ node_modules/
 dist/
 .ssr/
 _screens/
+.vercel/
 *.log
 .DS_Store
 Thumbs.db
+
+.vercel
+.env*

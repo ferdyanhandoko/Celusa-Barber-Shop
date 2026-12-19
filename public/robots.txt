@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://celusa.studio/sitemap.xml
+Sitemap: https://celusa-barber-shop.vercel.app/sitemap.xml
